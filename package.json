@@ -1,0 +1,26 @@
+{
+  "name": "guren-tongti",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "start": "node server/index.mjs",
+    "preview": "node server/index.mjs",
+    "check": "tsc --noEmit",
+    "test": "node --test server/api.test.mjs test/scoring.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/noto-serif-sc": "^5.2.8",
+    "@netlify/database": "^2.0.4",
+    "postgres": "^4.2.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^8.0.0"
+  }
+}
